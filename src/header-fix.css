@@ -1,0 +1,52 @@
+/* DEFINITIVE HEADER ALIGNMENT FIX */
+/* This file contains the final solution for header overlap issues */
+
+/* Force all main content areas to have proper spacing from fixed header */
+main,
+.main-content,
+.page-content,
+.home-container,
+.products-container,
+.product-detail-container {
+  margin-top: 100px !important;
+  padding-top: 20px !important;
+}
+
+/* Ensure the App main element has the correct spacing */
+.App main {
+  padding-top: 100px !important;
+  margin-top: 0 !important;
+}
+
+/* Override any component-specific styles that might conflict */
+.home-page main,
+.products-page main,
+.product-detail-page main,
+.cart-page main,
+.orders-page main,
+.checkout-page main {
+  padding-top: 100px !important;
+  margin-top: 0 !important;
+}
+
+/* Ensure proper spacing for all content containers */
+.container {
+  padding-top: 20px !important;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+  main,
+  .main-content,
+  .page-content,
+  .home-container,
+  .products-container,
+  .product-detail-container {
+    margin-top: 110px !important;
+    padding-top: 15px !important;
+  }
+  
+  .App main {
+    padding-top: 110px !important;
+  }
+}
